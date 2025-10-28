@@ -1,0 +1,9 @@
+EC2
+public ip add:-3.81.80.85
+public DNS:-ec2-3-81-80-85.compute-1.amazonaws.com
+Security Group-sg-01477db2e6a02189d
+----------------------------------------------
+RDS
+Db-name:ecommerce-db
+Databse password:-nithin1234
+Endpoint:-ecommerce-db.ccvm1b4ahixg.us-east-1.rds.amazonaws.com
